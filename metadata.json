@@ -1,0 +1,6 @@
+{
+  "name": "KUDI - Direct Farmer Support",
+  "description": "Give directly to a named Nigerian farmer, vouched for by a named agent. Interactive demo and waitlist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
